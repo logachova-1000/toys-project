@@ -1,0 +1,68 @@
+/* ==== Загальні стилі ==== */
+body {
+    font-family: Arial, sans-serif;
+    background: url("images/fon.jpg") no-repeat center top fixed;
+    background-size: cover;
+    margin: 0;
+    padding: 40px;
+    text-align: center;
+}
+
+/* Заголовки */
+h2 {
+    color: #3a1b02;
+    margin-bottom: 15px;
+}
+
+/* Текст */
+p {
+    color: #3a1b02; /* коричневий */
+}
+
+/* Картка-контейнер */
+.container {
+    background: rgba(189, 151, 126, 0.85);
+    padding: 25px;
+    margin: 0 auto;
+    max-width: 600px;
+    border-radius: 15px;
+    box-shadow: 0 0 25px rgba(0,0,0,0.3);
+    backdrop-filter: blur(4px);
+
+    /* Додано для анімації */
+    transition: 0.3s ease;
+    transform: translateY(0);
+}
+
+/* Ефект паріння при наведенні */
+.container:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 30px 45px rgba(0,0,0,0.4);
+}
+
+/* Фото */
+img {
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.3);
+    margin-top: 10px;
+
+    /* Додано плавне збільшення */
+    transition: 0.3s ease;
+}
+
+/* Фото збільшується при наведенні */
+.container:hover img {
+    transform: scale(1.03);
+}
+
+/* Посилання */
+a {
+    color: #3d1b07;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration: underline;
+}
